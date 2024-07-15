@@ -42,3 +42,8 @@ docker image prune
 ```bash
 docker images
 ```
+
+### docker container 내부에 들어가기
+```bash
+docker exec -it $(container name) /bin/sh
+```
