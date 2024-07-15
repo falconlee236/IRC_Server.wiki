@@ -1,4 +1,6 @@
-[RFC 1459](https://datatracker.ietf.org/doc/html/rfc1459)
+[RFC 1459](https://datatracker.ietf.org/doc/html/rfc1459)  
+[Response 양식](https://rfc.keepwork.ing/rfc1459)
+
 # 0. 과제에서 요구하는 명령어는 KICK, INVITE, TOPIC, MODE
 
 # 1. Introduction
